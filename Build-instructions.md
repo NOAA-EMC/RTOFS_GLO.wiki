@@ -1,5 +1,8 @@
 Welcome to the RTOFS_GLO wiki!
 
+# To build [RTOFS](https://github.com/NOAA-EMC/RTOFS_GLO/)
+- Follow steps listed [here](https://github.com/NOAA-EMC/RTOFS_GLO/blob/develop/README.md)
+
 # To build [HYCOM-tools](https://github.com/HYCOM/HYCOM-tools)
 
 1. Clone [RTOFS](https://github.com/NOAA-EMC/RTOFS_GLO): `git clone --recursive git@github.com:NOAA-EMC/RTOFS_GLO.git`
