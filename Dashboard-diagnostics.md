@@ -10,7 +10,7 @@
 We use the bathymetry to illustrate these regions
 
 ## Global 
-![Untitled](https://github.com/user-attachments/assets/2d3e7533-fcf0-4cfa-a38d-e59c2ecc0847)
+![Untitled](https://github.com/user-attachments/assets/89fd250d-f4c5-45e8-9db4-104c34f2ed92)
 
 ## Arctic
 ![Untitled](https://github.com/user-attachments/assets/fee61056-0647-4a67-8dfe-91ce5d99ddf8)
