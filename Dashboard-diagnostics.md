@@ -5,6 +5,7 @@
 3. Antarctic
 4. Eq. Pacific
 5. Atlantic
+6. Tropics and extratropics
 
 We use the bathymetry to illustrate these regions
 
@@ -22,6 +23,12 @@ We use the bathymetry to illustrate these regions
 
 ## Atlantic
 ![Untitled](https://github.com/user-attachments/assets/fe349ca3-04a7-4bc2-a314-1a40f5e98f3d)
+
+## Tropics and extratropics
+![Untitled](https://github.com/user-attachments/assets/4f96eab6-762b-4469-94e2-32cbffafebd0)
+
+## Summary of all regions (in one figure). Look for intersection of lines.
+
 
 
 
