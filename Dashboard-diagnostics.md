@@ -1,8 +1,18 @@
 # Spatial mean and standard deviation (not weighted by grid) for following regions
+
 1. Global
 2. Arctic
 3. Antarctic
 4. Eq. Pacific
 
+We use the bathymetry to illustrate these regions
+
 ## Global 
 ![Untitled](https://github.com/user-attachments/assets/2d3e7533-fcf0-4cfa-a38d-e59c2ecc0847)
+
+## Arctic
+![Untitled](https://github.com/user-attachments/assets/fee61056-0647-4a67-8dfe-91ce5d99ddf8)
+
+## Antarctic
+![Untitled](https://github.com/user-attachments/assets/b085e0a0-4642-4656-a68a-26b52277266d)
+
