@@ -16,3 +16,7 @@ We use the bathymetry to illustrate these regions
 ## Antarctic
 ![Untitled](https://github.com/user-attachments/assets/b085e0a0-4642-4656-a68a-26b52277266d)
 
+## Equatorial Pacific
+![Untitled](https://github.com/user-attachments/assets/e25f82c7-8d00-41db-91d8-55f463b567e0)
+
+
