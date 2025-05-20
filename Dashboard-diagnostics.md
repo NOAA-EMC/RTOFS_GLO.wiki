@@ -25,7 +25,7 @@ We use the bathymetry to illustrate these regions
 ![Untitled](https://github.com/user-attachments/assets/fe349ca3-04a7-4bc2-a314-1a40f5e98f3d)
 
 ## Tropics and extratropics
-![Untitled](https://github.com/user-attachments/assets/4f96eab6-762b-4469-94e2-32cbffafebd0)
+![Untitled](https://github.com/user-attachments/assets/e0d4c2a3-2c51-4f00-9cd9-c6bea30f417b)
 
 ## Summary of all regions (in one figure). Look for intersection of lines.
 ![Untitled](https://github.com/user-attachments/assets/a196743f-b9c2-41b3-86cc-394ff90dfde5)
