@@ -28,7 +28,8 @@ We use the bathymetry to illustrate these regions
 ![Untitled](https://github.com/user-attachments/assets/4f96eab6-762b-4469-94e2-32cbffafebd0)
 
 ## Summary of all regions (in one figure). Look for intersection of lines.
+![Untitled](https://github.com/user-attachments/assets/a196743f-b9c2-41b3-86cc-394ff90dfde5)
 
-
+Above plots were creating using [this notebook](https://colab.research.google.com/drive/1OjY7yNSnK6lVY_KtGvdEDmocvH-rjoBL?usp=sharing); it is **not** world readable! 
 
 
