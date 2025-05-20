@@ -4,6 +4,7 @@
 2. Arctic
 3. Antarctic
 4. Eq. Pacific
+5. Atlantic
 
 We use the bathymetry to illustrate these regions
 
@@ -18,5 +19,9 @@ We use the bathymetry to illustrate these regions
 
 ## Equatorial Pacific
 ![Untitled](https://github.com/user-attachments/assets/e25f82c7-8d00-41db-91d8-55f463b567e0)
+
+## Atlantic
+![Untitled](https://github.com/user-attachments/assets/fe349ca3-04a7-4bc2-a314-1a40f5e98f3d)
+
 
 
