@@ -32,7 +32,7 @@ We use the bathymetry to illustrate these regions
 
 Above plots were creating using [this notebook](https://colab.research.google.com/drive/1OjY7yNSnK6lVY_KtGvdEDmocvH-rjoBL?usp=sharing); it is **not** world readable! 
 
-## Illustration/example usage of follows, [showing plots of SSH for the above mentioned `Tropics and extratropics`.](https://github.com/NOAA-EMC/RTOFS_GLO/pull/60#issuecomment-2898902024)
+## Illustration/example usage follows, [showing plots of SSH for the above mentioned `Tropics and extratropics`.](https://github.com/NOAA-EMC/RTOFS_GLO/pull/60#issuecomment-2898902024)
 
 ```
 #!/bin/bash
