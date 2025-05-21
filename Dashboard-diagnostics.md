@@ -32,4 +32,29 @@ We use the bathymetry to illustrate these regions
 
 Above plots were creating using [this notebook](https://colab.research.google.com/drive/1OjY7yNSnK6lVY_KtGvdEDmocvH-rjoBL?usp=sharing); it is **not** world readable! 
 
+## Illustration/example usage of follows, [showing plots of SSH for the above mentioned `Tropics and extratropics`.](https://github.com/NOAA-EMC/RTOFS_GLO/pull/60#issuecomment-2898902024)
 
+```
+#!/bin/bash
+
+base_dir="/u/santha.akella/tmp/plot_converted_nc/scripts/UFS_helpers/"
+data_path_root="/lfs/h2/emc/ptmp/santha.akella/data/arch2nc/"
+
+# -- SSH --
+var_name="SSH"
+
+# v2.4
+sys_name="v2p4"
+./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-03-31 1 yes
+mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+
+./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-04-09 1 yes
+mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+
+./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-04-19 1 yes
+mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+
+./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-04-23 1 yes
+mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+# --
+```
