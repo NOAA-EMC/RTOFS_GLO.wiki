@@ -27,6 +27,9 @@ We use the bathymetry to illustrate these regions
 ## Tropics and extratropics
 ![Untitled](https://github.com/user-attachments/assets/e0d4c2a3-2c51-4f00-9cd9-c6bea30f417b)
 
+## East Pacific
+![Untitled](https://github.com/user-attachments/assets/4104e8b0-fc2e-45af-a3a0-b3e987ad8e6a)
+
 ## Summary of all regions (in one figure). Look for intersection of lines.
 ![Untitled](https://github.com/user-attachments/assets/a196743f-b9c2-41b3-86cc-394ff90dfde5)
 
