@@ -107,9 +107,9 @@ Following steps are also listed at `scripts/UFS_helpers/README.md`:
 ![Eq_Pac_SSH_summary](https://github.com/user-attachments/assets/3d06f704-ebd6-4cd9-adf0-8da1ab3b9f05)
 ![Antarctic_SSH_summary](https://github.com/user-attachments/assets/3477902d-f679-4dbc-a344-978fe71344d0)
 ![Arctic_SSH_summary](https://github.com/user-attachments/assets/3bf5dcb9-2a4e-43aa-8e84-0ed8e0fe3ac7)
-![Atlantic_SSH_summary](https://github.com/user
+![Atlantic_SSH_summary](https://github.com/user-attachments/assets/cda581e2-1d2b-4f12-b025-74ebb74acc37)
 ![e_Pac_SSH_summary](https://github.com/user-attachments/assets/5e0845c3-2ea2-40da-bd5d-20aa506dc6df)
--attachments/assets/cb0f89c5-23e9-4331-acac-c03f8308c830)
+
 
 All done!
 
