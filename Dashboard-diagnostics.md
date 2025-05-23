@@ -37,27 +37,74 @@ Above plots were creating using [this notebook](https://colab.research.google.co
 
 ## Illustration/example usage follows, [showing plots of SSH for the above mentioned `Tropics and extratropics`.](https://github.com/NOAA-EMC/RTOFS_GLO/pull/60#issuecomment-2898902024)
 
-```
-#!/bin/bash
+# Sequence of steps to create _dashboard_:
 
-base_dir="/u/santha.akella/tmp/plot_converted_nc/scripts/UFS_helpers/"
-data_path_root="/lfs/h2/emc/ptmp/santha.akella/data/arch2nc/"
+**Clone RTOFS**: `git clone git@github.com:NOAA-EMC/RTOFS_GLO.git`
 
-# -- SSH --
-var_name="SSH"
+`cd RTOFS_GLO/scripts/UFS_helpers`
 
-# v2.4
-sys_name="v2p4"
-./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-03-31 1 yes
-mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+1. Gather the data, if it is past `5-days`, one has to get that from the HPSS (tape/archive). Examples:
+   - version **2.4**: 
+   ```
+   ./get_data_from_hpss.sh 2025-04-30 22 v2p4 /lfs/h2/emc/ptmp/santha.akella/data/rtofs rtofs_glo.t00z.n00.archs.
+   ```
 
-./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-04-09 1 yes
-mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+   - version **2.5** (parallel): 
+   ```
+   ./get_data_from_hpss.sh 2025-04-30 22 v2p5 /lfs/h2/emc/ptmp/santha.akella/data/rtofs rtofs_glo.t00z.n00.archs.
+   ```
 
-./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-04-19 1 yes
-mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+2. Convert format (archive to netcdf).
+2.a Edit `config_archive_to_nc.yaml`
+2.b Load python modules (manually)!
+    ```
+    module use /apps/dev/modulefiles/
+    ml ve/evs/2.0_py312
+    ```
+    Recommend checking (manually) that the modules have been loaded.
+2.c Convert: `./convert_2d_archive_2nc.py --config_file ./config_archive_to_nc.yaml`
 
-./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-04-23 1 yes
-mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
-# --
-```
+3. Gather statistics, also save plots of `SSH` on `May 20, 2025` for the above shown regions:
+
+    ```
+    #!/bin/bash
+
+    base_dir="/u/santha.akella/tmp/plot_converted_nc/scripts/UFS_helpers/"
+    data_path_root="/lfs/h2/emc/ptmp/santha.akella/data/arch2nc/"
+
+    var_name="SSH"
+    sys_name="v2p4"
+
+    ./get_dashboard_data.sh cac ${sys_name} ${data_path_root}/${sys_name} ${var_name} 2025-05-19 1 yes
+    mv ${base_dir}/scratch_${sys_name}/${var_name}/*.png ${base_dir}/scratch_${sys_name}/
+    ```
+
+    **Note**: 
+    - (Of course) It is much **faster** if plots are **not** saved! 
+    - Statistics (mean and standard deviation) are saved to ASCII files.
+    - Find output(plots and statistics) in `${base_dir}/scratch_${sys_name}/${var_name}/` or what ever was set (above).
+
+ 
+    Following figures show the saved plots.
+
+![SSH_Global_2025-05-20T00](https://github.com/user-attachments/assets/9c1c76e7-9138-4866-8220-bb4a374b2992)
+![SSH_Trop_2025-05-20T00](https://github.com/user-attachments/assets/a45efd4e-c2c9-4e17-b966-e9737b986839)
+![SSH_Eq_Pac_2025-05-20T00](https://github.com/user-attachments/assets/d8213911-d579-46d4-933d-a6a066d76fd2)
+![SSH_Antarctic_2025-05-20T00](https://github.com/user-attachments/assets/53973137-dd6a-4876-8c92-ad45144bbe09)
+![SSH_Arctic_2025-05-20T00](https://github.com/user-attachments/assets/576ce34c-830d-4b83-b119-140237ae0671)
+![SSH_Atlantic_2025-05-20T00](https://github.com/user-attachments/assets/38e136f0-5292-4f5c-b544-f24ddc56b7b1)
+![SSH_e_Pac_2025-05-20T00](https://github.com/user-attachments/assets/236d9e4e-97fb-4eeb-a695-2025c542e8cb)
+
+4. Create dashboard plots:
+
+
+    ```
+
+    ```
+
+All done!
+
+## To- do (next steps):
+1. Clean up [this figure](https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#summary-of-all-regions-in-one-figure-look-for-intersection-of-lines)- to show the regions **clearly**.
+2. Statistics (mean and standard deviation) should be weighted by the grid area- easier with MOM6!
+3. Extend to include 3-d fields, beyond the 2-d fields (SSH, SST, SSS, Currents).
