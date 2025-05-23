@@ -43,6 +43,8 @@ Above plots were creating using [this notebook](https://colab.research.google.co
 
 `cd RTOFS_GLO/scripts/UFS_helpers`
 
+Following steps are also listed at `scripts/UFS_helpers/README.md`:
+
 1. Gather the data, if it is past `5-days`, one has to get that from the HPSS (tape/archive). Examples:
    - version **2.4**: 
    ```
@@ -84,7 +86,6 @@ Above plots were creating using [this notebook](https://colab.research.google.co
     - Statistics (mean and standard deviation) are saved to ASCII files.
     - Find output(plots and statistics) in `${base_dir}/scratch_${sys_name}/${var_name}/` or what ever was set (above).
 
- 
     Following figures show the saved plots.
 
 ![SSH_Global_2025-05-20T00](https://github.com/user-attachments/assets/9c1c76e7-9138-4866-8220-bb4a374b2992)
@@ -96,11 +97,17 @@ Above plots were creating using [this notebook](https://colab.research.google.co
 ![SSH_e_Pac_2025-05-20T00](https://github.com/user-attachments/assets/236d9e4e-97fb-4eeb-a695-2025c542e8cb)
 
 4. Create dashboard plots:
+4.a Edit configuration (as needed), set via: `config_dashboard.yaml`
+4.b `./plot_dashboard.py`
 
-
-    ```
-
-    ```
+![Global_SSH_summary](https://github.com/user-attachments/assets/f156b417-c254-451c-8a7c-91ad1daf3f3c)
+![Trop_SSH_summary](https://github.com/user-attachments/assets/610203a8-ec44-44f0-9efe-2dcd071744d9)
+![Eq_Pac_SSH_summary](https://github.com/user-attachments/assets/3d06f704-ebd6-4cd9-adf0-8da1ab3b9f05)
+![Antarctic_SSH_summary](https://github.com/user-attachments/assets/3477902d-f679-4dbc-a344-978fe71344d0)
+![Arctic_SSH_summary](https://github.com/user-attachments/assets/3bf5dcb9-2a4e-43aa-8e84-0ed8e0fe3ac7)
+![Atlantic_SSH_summary](https://github.com/user
+![e_Pac_SSH_summary](https://github.com/user-attachments/assets/5e0845c3-2ea2-40da-bd5d-20aa506dc6df)
+-attachments/assets/cb0f89c5-23e9-4331-acac-c03f8308c830)
 
 All done!
 
