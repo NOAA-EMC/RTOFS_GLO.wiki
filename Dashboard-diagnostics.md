@@ -97,7 +97,9 @@ Following steps are also listed at `scripts/UFS_helpers/README.md`:
 ![SSH_e_Pac_2025-05-20T00](https://github.com/user-attachments/assets/236d9e4e-97fb-4eeb-a695-2025c542e8cb)
 
 4. Create dashboard plots:
+
 4.a Edit configuration (as needed), set via: `config_dashboard.yaml`
+
 4.b `./plot_dashboard.py`
 
 ![Global_SSH_summary](https://github.com/user-attachments/assets/f156b417-c254-451c-8a7c-91ad1daf3f3c)
