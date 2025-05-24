@@ -1,11 +1,12 @@
 # Spatial mean and standard deviation (not weighted by grid) for following regions
 
-1. Global
-2. Arctic
-3. Antarctic
-4. Eq. Pacific
-5. Atlantic
-6. Tropics and extratropics
+1. [Global](https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#global)
+2. [Arctic](https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#arctic
+3. [Antarctic](https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#antarctic)
+4. [Eq. Pacific(https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#equatorial-pacific)
+5. [Atlantic](https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#atlantic)
+6. [Tropics and extratropics](https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#tropics-and-extratropics)
+7. [East Pacific](https://github.com/NOAA-EMC/RTOFS_GLO/wiki/Dashboard-diagnostics#east-pacific)
 
 We use the bathymetry to illustrate these regions
 
