@@ -1,4 +1,4 @@
 Following 2 options:
 
 1. Via [NODD](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.noaa.gov/information-technology/open-data-dissemination&ved=2ahUKEwjM05Psg6yPAxWWFmIAHauNJlgQFnoECAwQAQ&usg=AOvVaw0mGHfJisTNig68g5xsRL1Z) at the [S3 bucket](https://noaa-nws-rtofs-pds.s3.amazonaws.com/index.html) which has past year or so - _current date_.
-2. If data from **many** past years (that is not beyond what is available at the S3 bucket), then one can try the [NESCC HPSS](https://docs.rdhpcs.noaa.gov/data/nescc_hpss.html](https://docs.rdhpcs.noaa.gov/data/nescc_hpss.html) with the needed credentials. The path is: `/NCEPPROD/5year/hpssprod/runhistory/`
+2. If data from **many** past years (that is not beyond what is available at the S3 bucket), then one can try the [NESCC HPSS](https://docs.rdhpcs.noaa.gov/data/nescc_hpss.html) with the needed credentials. The path is: `/NCEPPROD/5year/hpssprod/runhistory/`
