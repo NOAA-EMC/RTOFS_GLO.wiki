@@ -4,6 +4,6 @@ Following 2 options:
 2. If data from **many** past years (that is not beyond what is available at the S3 bucket), then one can try the [NESCC HPSS](https://docs.rdhpcs.noaa.gov/data/nescc_hpss.html) with the needed credentials; details are following.
 
 On the NESCC HPSS, the path to:
-- Restarts: can be found at: `/NCEPPROD/hpssprod/runhistory/rh{yyyy}/{yyyymm}/{yyyymmdd}/com_rtofs_{version}_rtofs.{yyyymmdd}.restart.tar`
+- **Restarts** can be found at: `/NCEPPROD/hpssprod/runhistory/rh{yyyy}/{yyyymm}/{yyyymmdd}/com_rtofs_{version}_rtofs.{yyyymmdd}.restart.tar`
 One needs to know the version number of RTOFS for any date (`yyyymmdd`). For that use [this information.](https://github.com/NOAA-EMC/RTOFS_GLO/issues/56#issuecomment-3422479383)
 - 
