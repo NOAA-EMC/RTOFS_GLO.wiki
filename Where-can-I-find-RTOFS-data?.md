@@ -9,5 +9,5 @@ One needs to know the version number of RTOFS for any date (`yyyymmdd`). For tha
 - Other files such as the following, can be found at: `dir=/NCEPPROD/5year/hpssprod/runhistory/rh{yyyy}/{yyyymm}/{yyyymmdd}/`.
   - Observations (after quality control): `${dir}/com_rtofs_{version}_rtofs.{yyyymmdd}.ncoda.tar`.
   - Background and analysis states: `${dir}/com_rtofs_{version}_rtofs.{yyyymmdd}.ncodavar.tar`.
-  - Forecasts and nowcast files: `${dd}/com_rtofs_{version}_rtofs.{yyyymmdd}.ab.tar`
+  - Forecasts and nowcast files: `${dd}/com_rtofs_{version}_rtofs.{yyyymmdd}.ab.tar`.
   
