@@ -1,3 +1,5 @@
+### Listing of RTOFS global scripts can be found [here.](https://github.com/NOAA-EMC/RTOFS_GLO/tree/develop/scripts)
+
 | # | Script Name | Purpose | Dependencies / Calls |
 | :--- | :--- | :--- | :--- |
 | **1** | `exrtofs_glo_ncoda_qc.sh` | <ul><li>Main driver for NCODA Quality Control.</li><li>Prepares incoming observation directories.</li><li>Executes parallel QC scripts for various instruments via MPI (`cfp`).</li><li>Runs data alarm to verify data volumes.</li><li>Copies QC data and logs to COM directory.</li></ul> | **Executables:**<br>`rtofs_ncoda_alarm`<br><br>**USH Scripts:**<br>`rtofs_ncoda_prep_ice.sh`<br>`rtofs_ncoda_ice_qc.sh`<br>`rtofs_ncoda_prep_sfc_sfcr_prof.sh`<br>`rtofs_ncoda_profile_qc.sh`<br>`rtofs_ncoda_sfcobs_qc.sh`<br>`rtofs_ncoda_sss_qc.sh`<br>`rtofs_ncoda_vel_qc.sh`<br>`rtofs_ncoda_ssh_qc.sh`<br>`rtofs_ncoda_npp_qc.sh`<br>`rtofs_ncoda_jpss_qc.sh`<br>`rtofs_ncoda_metop_qc.sh`<br>`rtofs_ncoda_himawari_qc.sh`<br>`rtofs_ncoda_goes_qc.sh`<br>`rtofs_ncoda_amsr_qc.sh`<br>`rtofs_ncoda_msg_qc.sh`<br>`rtofs_ncodaqc2com.sh` |
