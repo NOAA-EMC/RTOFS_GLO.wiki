@@ -18,4 +18,6 @@
 | **14** | `exrtofs_glo_gzip.sh` | <ul><li>Compresses (gzipping via `pigz` or `tar`) large restart and archive files.</li><li>Uses MPI (`cfp`) to compress files in parallel.</li><li>Alerts `db_net` when tarballs are created and moved to COM.</li></ul> | **None (System utils only)** |
 | **15** | `exrtofs_glo_gempak.sh` | <ul><li>Converts GRIB2 files into GEMPAK format.</li><li>Generates hourly grids (00 to 72) for specified regions (Alaska, Bering, W. Atlantic).</li><li>Uses `mpiexec` to parallelize GEMPAK generation.</li><li>Generates missing F000 files using wgrib2 and GEMPAK utilities.</li></ul> | **Executables:**<br>`wgrib2`<br>`nagrib2` (GEMPAK)<br>`gdcfil` (GEMPAK)<br>`gddiag` (GEMPAK)<br><br>**Scripts:**<br>`gempak.sh` (from `$GEMPAKrtofs`) |
 
-*Note: `$RUN` refers to `rtofs` in the dependencies listed above.*
+**Notes**: 
+- `$RUN` refers to `rtofs` in the dependencies listed above.
+- Sequence of execution is not necessarily in the order of listing of scripts.
