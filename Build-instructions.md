@@ -23,3 +23,34 @@ setenv NCDFC  /apps/prod/hpc-stack/intel-19.1.3.304/netcdf/4.7.4/
 setenv NCDF   /apps/prod/hpc-stack/intel-19.1.3.304/netcdf/4.7.4/
 setenv EXTRANCDF `nf-config --flibs`
 ```
+
+# A note on submodules
+[RTOFS/sorc](https://github.com/NOAA-EMC/RTOFS_GLO/tree/develop/sorc) points to the following submodules:
+1. [ufs_model.fd](https://github.com/ufs-community/ufs-weather-model/tree/develop)
+2. [ufs_utils.fd](https://github.com/ufs-community/UFS_UTILS/tree/develop)
+
+We are currently using the `develop` branches of the above. 
+As those repositories update their develop branch, we need to update as well, see below.
+
+```
+git clone --recurse-submodules git@github.com:NOAA-EMC/RTOFS_GLO.git
+cd RTOFS_GLO
+
+# Update ufs_model.fd
+cd sorc/ufs_model.fd
+git fetch
+git checkout develop  # replace with target branch if different
+git pull origin develop
+
+# Update ufs_utils.fd
+cd ../ufs_utils.fd
+git fetch
+git checkout develop  # replace with target branch if different
+git pull origin develop
+
+# Return to root and commit
+cd ../..
+git add sorc/ufs_model.fd sorc/ufs_utils.fd
+git submodule update --init --recursive
+git commit -m "Update submodules to latest develop branch"
+```
