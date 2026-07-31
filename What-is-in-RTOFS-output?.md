@@ -73,3 +73,58 @@ These files contain 3-dimensional fields output at a 6-hourly frequency specific
 
 * **Forecast Examples:** `rtofs_glo_3dz_f006_6hrly_hvr_US_east.nc`
 * **Nowcast Examples:** `rtofs_glo_3dz_n006_6hrly_hvr_US_east.nc`
+
+
+## 2D Surface/Global Fields (`2ds`)
+
+The 2D surface files share a common global high-resolution grid. 
+
+**Common Dimensions:**
+* `MT`: Time (Unlimited)
+* `Y`: 3298 (Latitude dimension)
+* `X`: 4500 (Longitude dimension)
+
+**Common Coordinate Variables:**
+* `Latitude` (degrees_north)
+* `Longitude` (degrees_east, 0 to 360)
+* `Date` (day as %Y%m%d.%f)
+
+---
+
+### 1. Diagnostics (`_diag.nc`)
+Contains 2-dimensional sea surface height, barotropic velocities, and layer thicknesses.
+
+| Variable | Standard Name | Units | Description |
+| :--- | :--- | :--- | :--- |
+| `ssh` | `sea_surface_elevation` | m | Sea surface height |
+| `u_barotropic_velocity` | `barotropic_eastward_sea_water_velocity` | m/s | Barotropic U-velocity (eastward) |
+| `v_barotropic_velocity` | `barotropic_northward_sea_water_velocity` | m/s | Barotropic V-velocity (northward) |
+| `surface_boundary_layer_thickness` | *None* | m | Surface boundary layer thickness |
+| `mixed_layer_thickness` | `ocean_mixed_layer_thickness` | m | Ocean mixed layer thickness |
+
+---
+
+### 2. Prognostics (`_prog.nc`)
+Contains 2-dimensional sea surface temperature, salinity, density, and surface velocities.
+*Note: Includes a `Layer` dimension of size 1 (representing the surface layer).*
+
+| Variable | Standard Name | Units | Description |
+| :--- | :--- | :--- | :--- |
+| `sst` | `sea_surface_temperature` | degC | Sea surface temperature |
+| `sss` | `sea_surface_salinity` | psu | Sea surface salinity |
+| `u_velocity` | `eastward_sea_water_velocity` | m/s | Surface U-velocity (eastward) |
+| `v_velocity` | `northward_sea_water_velocity` | m/s | Surface V-velocity (northward) |
+| `layer_density` | `sea_water_potential_density` | sigma | Sea water potential density |
+
+---
+
+### 3. Ice Fields (`_ice.nc`)
+Contains 2-dimensional fields describing sea ice characteristics and movement.
+
+| Variable | Standard Name | Units | Description |
+| :--- | :--- | :--- | :--- |
+| `ice_coverage` | `ice_coverage` | *unitless* (0 to 1) | Fractional ice coverage |
+| `ice_thickness` | `ice_thickness` | m | Ice thickness |
+| `ice_temperature` | `ice_temperature` | degC | Ice temperature |
+| `ice_uvelocity` | `ice_uvelocity` | m/s | Ice U-velocity (eastward) |
+| `ice_vvelocity` | `ice_vvelocity` | m/s | Ice V-velocity (northward) |
