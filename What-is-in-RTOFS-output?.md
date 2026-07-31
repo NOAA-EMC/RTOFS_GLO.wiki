@@ -137,3 +137,54 @@ The Nowcast/Hindcast files (e.g., `rtofs_glo_2ds_n000_prog.nc` to `n024`) share 
 > In the `_prog.nc` and `_diag.nc` files, the internal time variables correctly reflect the valid time of the data (e.g., at `f192`, `MT = 45876` and `Date = 20260808.0000`). 
 > 
 > However, in the **`_ice.nc`** files, the internal time variables are strictly unpopulated. `MT` is statically set to `0`, and `Date` defaults to the epoch origin (`19001230.0000`). When parsing `_ice.nc` files, users must derive the valid time dynamically from the filename's forecast/nowcast offset (e.g., `f192`) and the directory's initialization date, rather than relying on the internal NetCDF time variables.
+
+
+## 3D Volume Fields (`3dz`)
+
+The 3D volume files contain depth-interpolated data. Unlike the surface fields, the structure and dimensions vary depending on whether you are accessing the Global Daily files or the Regional High-Resolution (6-hourly) files.
+
+**Common Coordinate Variables (All 3D Files):**
+* `Depth` (m, positive down, Z-axis)
+* `Latitude` (degrees_north)
+* `Longitude` (degrees_east)
+* `Date` (day as %Y%m%d.%f)
+
+---
+
+### 1. Global Daily Fields (`_daily_3z*.nc`)
+Output every 24 hours, these files cover the global domain. To manage file size, individual variables are split into separate files.
+
+**Dimensions:**
+* `Y`: 3298 | `X`: 4500 (Global grid)
+* `Depth`: 33 standard depth levels
+
+| File Suffix | Variable | Standard Name | Units |
+| :--- | :--- | :--- | :--- |
+| `*_daily_3zsio.nc` | `salinity` | `sea_water_salinity` | psu |
+| `*_daily_3ztio.nc` | `temperature` | `sea_water_potential_temperature` | degC |
+| `*_daily_3zuio.nc` | `u` | `eastward_sea_water_velocity` | m/s |
+| `*_daily_3zvio.nc` | `v` | `northward_sea_water_velocity` | m/s |
+
+---
+
+### 2. Regional High-Resolution Fields (`_6hrly_hvr_*.nc`)
+Output every 6 hours, these files provide targeted coastal coverage. Unlike the global files, **all four 3D variables are combined into a single file**, and they feature a higher vertical resolution.
+
+**Dimensions:**
+* `Depth`: 40 high-resolution depth levels
+* `Y` / `X`: Varies by region:
+  * **Alaska:** Y = 850, X = 712
+  * **US East:** Y = 1710, X = 742
+  * **US West:** (Region-specific dimensions)
+
+**Variables Contained in Each Regional File:**
+
+| Variable | Standard Name | Units | Description |
+| :--- | :--- | :--- | :--- |
+| `u` | `eastward_sea_water_velocity` | m/s | 3D U-velocity (eastward) |
+| `v` | `northward_sea_water_velocity` | m/s | 3D V-velocity (northward) |
+| `temperature` | `sea_water_potential_temperature` | degC | 3D Potential temperature |
+| `salinity` | `sea_water_salinity` | psu | 3D Salinity |
+
+---
+*Note: Just like the 2D surface files, 3D files are available as both forecasts (`f006` to `f192`) and nowcasts (`n006` to `n024`).*
