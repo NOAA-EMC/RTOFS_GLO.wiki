@@ -128,3 +128,12 @@ Contains 2-dimensional fields describing sea ice characteristics and movement.
 | `ice_temperature` | `ice_temperature` | degC | Ice temperature |
 | `ice_uvelocity` | `ice_uvelocity` | m/s | Ice U-velocity (eastward) |
 | `ice_vvelocity` | `ice_vvelocity` | m/s | Ice V-velocity (northward) |
+
+
+### Nowcast Files (`n***`)
+The Nowcast/Hindcast files (e.g., `rtofs_glo_2ds_n000_prog.nc` to `n024`) share the exact same grid, dimensions, and variables as their Forecast counterparts. The files are output at 1-hourly intervals, mapping incrementally backward from the model initialization time.
+
+> **⚠️ Known Anomaly: Internal Time Coordinates in Ice Files (`_ice.nc`)**
+> In the `_prog.nc` and `_diag.nc` files, the internal time variables correctly reflect the valid time of the data (e.g., at `f192`, `MT = 45876` and `Date = 20260808.0000`). 
+> 
+> However, in the **`_ice.nc`** files, the internal time variables are strictly unpopulated. `MT` is statically set to `0`, and `Date` defaults to the epoch origin (`19001230.0000`). When parsing `_ice.nc` files, users must derive the valid time dynamically from the filename's forecast/nowcast offset (e.g., `f192`) and the directory's initialization date, rather than relying on the internal NetCDF time variables.
