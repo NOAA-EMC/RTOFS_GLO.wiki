@@ -188,3 +188,12 @@ Output every 6 hours, these files provide targeted coastal coverage. Unlike the 
 
 ---
 *Note: Just like the 2D surface files, 3D files are available as both forecasts (`f006` to `f192`) and nowcasts (`n006` to `n024`).*
+
+---
+
+### A Note on Nowcast Files (`n***`)
+The 3D Nowcast/Hindcast files (e.g., `rtofs_glo_3dz_n024_daily_3zsio.nc` or `rtofs_glo_3dz_n006_6hrly_hvr_alaska.nc`) mirror the exact same structure, dimensions, and variables as their Forecast counterparts. 
+
+* **Global Daily Nowcasts** maintain the 33 depth levels and split variables.
+* **Regional High-Resolution Nowcasts** maintain the 40 depth levels and combined variables.
+* **Time Coordinates:** Unlike the 2D `_ice.nc` anomaly, the internal `MT` and `Date` variables in **all** 3D nowcast files populate correctly, accurately reflecting the incremental valid time.
