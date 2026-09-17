@@ -13,4 +13,7 @@ This page lists URLs/source to download grid and bathymetry files used in RTOFS.
   - Gaea C6: `/gpfs/f6/drsa-precip3/world-shared/role.glopara/fix/mom6/20250128/008/`
   - Ursa: `/scratch3/NCEPDEV/global/role.glopara/fix/mom6/20250128/008/`
   - [S3 bucket](https://noaa-nws-global-pds.s3.amazonaws.com/index.html#fix/mom6/20250128/008/)
-- See full list of [paths/URLs available here.](https://docs.google.com/spreadsheets/d/1BeIvcz6TO3If4YCqkUK-oz_kGS9q2wTjwLS-BBemSEY/edit?gid=526608225#gid=526608225)
+- See full list of fix file [paths/URLs available here.](https://docs.google.com/spreadsheets/d/1BeIvcz6TO3If4YCqkUK-oz_kGS9q2wTjwLS-BBemSEY/edit?gid=526608225#gid=526608225)
+- For sake of diagnostics, we require detailed information regarding [certain variables.](https://github.com/NOAA-GFDL/MOM6-examples/blob/a5ebafec64c12f308d9f740ce40be1c1bfddd25a/ice_ocean_SIS2/OM4_025/diag_table.MOM6#L38-L67) An **`ocean_static.nc`** has been saved on the HPSS, fetch it via:`hsi get /NCEPDEV/emc-ocean/5year/Santha.Akella/ocean_static/rtofs.v3_proto/ocean_static.nc`
+  - **Note:** A similar file, but for runs made at p025 resolution is also available at: `/NCEPDEV/emc-ocean/5year/Santha.Akella/ocean_static/gfs_v17/`
+
