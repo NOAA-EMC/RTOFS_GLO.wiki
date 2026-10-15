@@ -197,3 +197,10 @@ The 3D Nowcast/Hindcast files (e.g., `rtofs_glo_3dz_n024_daily_3zsio.nc` or `rto
 * **Global Daily Nowcasts** maintain the 33 depth levels and split variables.
 * **Regional High-Resolution Nowcasts** maintain the 40 depth levels and combined variables.
 * **Time Coordinates:** Unlike the 2D `_ice.nc` anomaly, the internal `MT` and `Date` variables in **all** 3D nowcast files populate correctly, accurately reflecting the incremental valid time.
+* To re-iterate on the `n-xx` convention, see below.
+```
+n-24 $\rightarrow$ Hour 00 ($24 - 24$)
+n-23 $\rightarrow$ Hour 01 ($24 - 23$)
+$\dots
+$n-01 $\rightarrow$ Hour 23 ($24 - 1$)
+```
